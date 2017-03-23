@@ -1,9 +1,9 @@
 Most of the wiring that needs to be handled is for power distribution. For each panel, a small channel should be drilled that will allow for about 3 cables' worth of space.
 
-The power cable can be any old cable (4 conductor, 22 AWG cable was used for the three prototype panels). Solder two wires in the cable to the +5V and GND pads on the side of the LED strip that also has a DOUT pad at the end. The other ends of the same wires will connect to the power supply.
+For power, I used 16 AWG speaker wire (tested with an 18 foot length, worked fine). Solder the wire with white stripe to GND and the wire without a stripe to 5V (it might be easiest to cut the connector on the panel and splice the wires coming from the connector together with the speaker wire). The other end of the speaker wire will connect to the power supply
 
-The next step is supplying power to the LED drivers. Cut a microUSB cable and solder the red wire to +5V and the black wire to GND on the other end of the power strip. This will allow us to power the Raspberry Pi Zero W from LED power.
+The next step is supplying power to the LED drivers. Cut a microUSB cable and solder the red wire to +5V and the black wire to GND (using one of the pads on the LED strip, perhaps). This will allow us to power the Raspberry Pi Zero W from LED power.
 
-Take the Teensy-LC and solder a wire of appropriate length to pin 17. Solder the other end to the LED strip to the pad marked DIN (this pad will be present on the side of the LED strip where the RPi0 is wired to). This will allow the Teensy to control the LEDs.
+Take the Teensy-LC and solder a wire of appropriate length to pin 17. Solder the other end to the LED strip to the pad marked DIN at one of the ends of the LED strip (pay attention to make sure you're soldering to the right end!). This will allow the Teensy to control the LEDs.
 
 Finally, connect the Teensy-LC to the Raspberry Pi Zero W using a USB OTG adapter and a short microUSB cable.
