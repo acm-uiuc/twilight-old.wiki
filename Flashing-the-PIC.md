@@ -1,0 +1,2 @@
+included in the /utils directory is a utility called ```flash```. In order to use it you must have the AVR dude programmer installed and the configuration for the PI. This can be setup automatically with the setup script. 
+Then compile the firmware using ```avr-gcc``` and flash the hex file with ```flash [PATH to hex file]``` 
